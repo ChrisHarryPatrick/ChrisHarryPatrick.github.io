@@ -8,7 +8,7 @@ export const ContactSection = () => {
     const form = new FormData(e.target);
     const subject = encodeURIComponent(`Hello from ${form.get("name")}`);
     const body = encodeURIComponent(form.get("message"));
-    window.location.href = `mailto:chris.harry2001@gmail.com?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:chrisharrypatrick@gmail.com?subject=${subject}&body=${body}`;
   };
 
   return (
@@ -38,10 +38,10 @@ export const ContactSection = () => {
                 <div>
                   <h4 className="font-medium"> Email</h4>
                   <a
-                    href="mailto:chris.harry2001@gmail.com"
+                    href="mailto:chrisharrypatrick@gmail.com"
                     className="text-muted-foreground hover:text-primary transition-colors"
                   >
-                    chris.harry2001@gmail.com
+                    chrisharrypatrick@gmail.com
                   </a>
                 </div>
               </div>
