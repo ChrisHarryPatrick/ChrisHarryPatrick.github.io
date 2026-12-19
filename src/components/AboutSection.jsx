@@ -1,4 +1,4 @@
-import { Briefcase, Code, User } from "lucide-react";
+import { Brain, Code, Database } from "lucide-react";
 
 export const AboutSection = () => {
   return (
@@ -12,21 +12,21 @@ export const AboutSection = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
           <div className="space-y-6">
             <h3 className="text-2xl font-semibold">
-              Passionate Software Developer
+              AI and Machine Learning Developer
             </h3>
 
             <p className="text-muted-foreground">
-              With a strong foundation in Java, SQL, and full-stack development,
-              I specialize in building scalable applications and interactive
-              user experiences. My academic background and hands-on teaching
-              experience reinforce my ability to break down complex concepts
-              into elegant solutions.
+              I finished my M.S. in Computer Science at the University of
+              Wisconsin-Milwaukee in 2025, where my coursework included
+              Machine Learning and Natural Language Processing. My research was
+              on federated learning for image classification.
             </p>
 
             <p className="text-muted-foreground">
-              I'm driven by a passion for clean code, system design, and
-              continuous learning—always exploring new tools and technologies to
-              stay at the cutting edge of software engineering.
+              I like putting AI to work on everyday problems: planning a
+              hotel's housekeeping, answering questions about PDFs with a local
+              model, or booking meetings by voice. I build the full stack around
+              it too, so people can actually use it.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 pt-4 justify-center">
@@ -49,16 +49,32 @@ export const AboutSection = () => {
             <div className="gradient-border p-6 card-hover">
               <div className="flex items-start gap-4">
                 <div className="p-3 rounded-full bg-primary/10">
+                  <Brain className="h-6 w-6 text-primary" />
+                </div>
+                <div className="text-left">
+                  <h4 className="font-semibold text-lg">
+                    AI & Machine Learning
+                  </h4>
+                  <p className="text-muted-foreground">
+                    Federated learning in PyTorch, NLP classifiers, document Q&A
+                    with local models and voice assistants.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div className="gradient-border p-6 card-hover">
+              <div className="flex items-start gap-4">
+                <div className="p-3 rounded-full bg-primary/10">
                   <Code className="h-6 w-6 text-primary" />
                 </div>
                 <div className="text-left">
                   <h4 className="font-semibold text-lg">
                     {" "}
-                    Software Development
+                    Full-Stack Development
                   </h4>
                   <p className="text-muted-foreground">
-                    Building robust and maintainable applications using Java,
-                    Python, and modern frameworks like React and JavaFX.
+                    Web apps with React, Next.js, NestJS and Express, plus desktop
+                    apps in JavaFX.
                   </p>
                 </div>
               </div>
@@ -66,33 +82,16 @@ export const AboutSection = () => {
             <div className="gradient-border p-6 card-hover">
               <div className="flex items-start gap-4">
                 <div className="p-3 rounded-full bg-primary/10">
-                  <User className="h-6 w-6 text-primary" />
-                </div>
-                <div className="text-left">
-                  <h4 className="font-semibold text-lg">
-                    Database & System Design
-                  </h4>
-                  <p className="text-muted-foreground">
-                    Optimizing performance and designing efficient systems using
-                    MySQL, PostgreSQL, and scalable backend architectures.
-                  </p>
-                </div>
-              </div>
-            </div>
-            <div className="gradient-border p-6 card-hover">
-              <div className="flex items-start gap-4">
-                <div className="p-3 rounded-full bg-primary/10">
-                  <Briefcase className="h-6 w-6 text-primary" />
+                  <Database className="h-6 w-6 text-primary" />
                 </div>
 
                 <div className="text-left">
                   <h4 className="font-semibold text-lg">
-                    Mentorship & Collaboration
+                    Data & System Design
                   </h4>
                   <p className="text-muted-foreground">
-                    Leading labs, guiding students, and contributing to team
-                    success through active mentorship and effective
-                    communication.
+                    PostgreSQL with Prisma, role-based access, real-time updates and
+                    apps that keep working when the wifi drops.
                   </p>
                 </div>
               </div>

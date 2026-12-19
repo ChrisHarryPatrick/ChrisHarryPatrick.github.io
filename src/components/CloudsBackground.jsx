@@ -11,9 +11,9 @@ export const CloudsBackground = () => {
       generatedClouds.push({
         id: i,
         size: Math.random() * 150 + 120,
-        x: Math.random() * 100,
         y: Math.random() * 50,
-        duration: Math.random() * 40 + 30,
+        duration: Math.random() * 40 + 50,
+        start: Math.random(),
         flip: Math.random() > 0.5 ? -1 : 1,
       });
     }
@@ -30,13 +30,14 @@ export const CloudsBackground = () => {
           style={{
             width: `${cloud.size}px`,
             height: `${cloud.size / 3.5}px`,
-            left: `${cloud.x}%`,
+            left: 0,
             top: `${cloud.y}%`,
             backgroundImage: "url('/cloud.svg')",
             backgroundRepeat: "no-repeat",
             backgroundSize: "contain",
             opacity: 0.4,
             animationDuration: `${cloud.duration}s`,
+            animationDelay: `-${cloud.start * cloud.duration}s`,
           }}
         />
       ))}

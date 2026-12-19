@@ -1,4 +1,4 @@
-A sleek and modern personal portfolio website built with React and Tailwind CSS, showcasing web & software development projects with a dynamic animated space theme (stars + meteor shower ✨🌠).
+Portfolio of Chris Harry Patrick, focused on AI and machine learning projects. Built with React and Tailwind CSS.
 
 
 ## 🛠️ Tech Stack
@@ -25,8 +25,8 @@ A sleek and modern personal portfolio website built with React and Tailwind CSS,
 
 ### 1. Clone the repo
 
-git clone https://github.com/ChrisHarryPatrick/Portfolio.git
-cd Portfolio
+git clone https://github.com/ChrisHarryPatrick/ChrisHarryPatrick.github.io.git
+cd ChrisHarryPatrick.github.io
 
 
 ### 2. Install dependencies
@@ -46,9 +46,9 @@ npm run dev
 
 ## 🌟 Customization Guide
 
-* **Text & Sections**: Modify in `src/pages/*`
+* **Text & Sections**: Modify in `src/components/*`
 * **Meteor Logic**: `StarBackground.jsx` handles randomized meteor logic and star field
-* **Colors & Theme**: Modify `tailwind.config.js` and custom CSS variables
+* **Colors & Theme**: Modify the CSS variables in `src/index.css`
 * **Resume / Projects**: Add links to your resume and update project cards with real links
 
 ---

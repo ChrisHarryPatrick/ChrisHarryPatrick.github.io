@@ -1,20 +1,43 @@
 export const SkillsSection = () => {
   const skillGroups = [
     {
+      title: "AI & Machine Learning 🤖",
+      items: [
+        "PyTorch",
+        "Federated Learning",
+        "Flower",
+        "NLP",
+        "LangChain",
+        "Ollama",
+        "RAG",
+        "LLM Applications",
+        "Forecasting",
+      ],
+    },
+    {
       title: "Languages 🧠",
-      items: ["Java", "Python", "C", "C++", "JavaScript", "SQL", "HTML", "CSS"],
+      items: ["Java", "Python", "TypeScript", "JavaScript", "SQL", "C", "C++", "HTML", "CSS"],
     },
     {
       title: "Frameworks & Libraries 🧩",
-      items: ["JavaFX", "React", "Docker"],
+      items: [
+        "React",
+        "Next.js",
+        "NestJS",
+        "Node.js",
+        "Express",
+        "Tailwind CSS",
+        "Socket.IO",
+        "JavaFX",
+      ],
     },
     {
       title: "Database Systems 🗄️",
-      items: ["MySQL", "PostgreSQL"],
+      items: ["PostgreSQL", "MySQL", "Prisma", "HNSWLib (vector store)"],
     },
     {
-      title: "Version Control & Collaboration 🤝",
-      items: ["Git", "GitHub"],
+      title: "Version Control & Tools 🤝",
+      items: ["Git", "GitHub", "Docker", "Jest"],
     },
   ];
 
@@ -29,7 +52,7 @@ export const SkillsSection = () => {
           {skillGroups.map((group, i) => (
             <div
               key={i}
-              className="relative z-10 bg-white dark:bg-card p-6 sm:p-8 rounded-2xl shadow-xl border border-border"
+              className="relative z-10 gradient-border p-6 sm:p-8 shadow-xs"
             >
               <h3 className="text-2xl font-semibold mb-6 text-foreground justify-center flex items-center gap-2">
                 {group.title}

@@ -8,7 +8,12 @@ export const StarBackground = () => {
     generateStars();
     generateMeteors(); // Initial batch
 
-    const handleResize = () => generateStars();
+    let width = window.innerWidth;
+    const handleResize = () => {
+      if (window.innerWidth === width) return;
+      width = window.innerWidth;
+      generateStars();
+    };
     window.addEventListener("resize", handleResize);
 
     // 🆕 Refresh meteors every 8 seconds
@@ -46,7 +51,7 @@ export const StarBackground = () => {
     const numberOfMeteors = 3 + Math.floor(Math.random() * 3); // 3–5 meteors
     const timestamp = Date.now(); // ensures unique ID
 
-    const newMeteors = Array.from({ length: numberOfMeteors }, (_, i) => ({
+    const newMeteors = Array.from({ length: numberOfMeteors }, () => ({
       id: `${timestamp}-${Math.random()}`, // fully unique
       size: Math.random() * 2 + 1,
       x: Math.random() * 100,
